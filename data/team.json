@@ -3,13 +3,12 @@
     {
       "name": "Marika Pellegrini, PhD",
       "group": "leadership",
-      "photo": "",
+      "photo": "/assets/photo.png",
       "role_it": "Professoressa associata · Responsabile del laboratorio",
       "role_en": "Associate Professor · Lab head",
       "bio_it": "Microbiologia agraria, microrganismi benefici, biodiversità del suolo, biocontrollo e biotecnologie ambientali.",
       "bio_en": "Agricultural microbiology, beneficial microorganisms, soil biodiversity, biocontrol and environmental biotechnology.",
       "orcid": "0000-0002-0073-9935",
-      "scopus_id": "",
       "researchgate": "https://www.researchgate.net/profile/Marika-Pellegrini"
     },
     {
@@ -30,10 +29,7 @@
       "photo": "/assets/oscar-gialdini.webp",
       "role_it": "Dottorando",
       "role_en": "PhD student",
-      "bio_it": "",
-      "bio_en": "",
       "orcid": "0009-0008-9201-8895",
-      "scopus_id": "",
       "researchgate": "https://www.researchgate.net/profile/Oscar-Giuseppe-Gialdini"
     },
     {
@@ -42,10 +38,7 @@
       "photo": "/assets/amedeo-mignini.webp",
       "role_it": "Dottorando",
       "role_en": "PhD student",
-      "bio_it": "",
-      "bio_en": "",
       "orcid": "0009-0000-7583-5019",
-      "scopus_id": "",
       "researchgate": "https://www.researchgate.net/profile/Amedeo-Mignini"
     },
     {
@@ -54,10 +47,7 @@
       "photo": "/assets/enrico-sabbi.webp",
       "role_it": "Dottorando · Micologo",
       "role_en": "PhD student · Mycologist",
-      "bio_it": "",
-      "bio_en": "",
       "orcid": "0009-0000-4864-6474",
-      "scopus_id": "",
       "researchgate": "https://www.researchgate.net/profile/Enrico-Sabbi"
     },
     {
@@ -66,11 +56,7 @@
       "photo": "/assets/camilla-salvatori.webp",
       "role_it": "Dottoranda",
       "role_en": "PhD student",
-      "bio_it": "",
-      "bio_en": "",
-      "orcid": "0009-0002-0507-0481",
-      "scopus_id": "",
-      "researchgate": ""
+      "orcid": "0009-0002-0507-0481"
     }
   ]
 }
