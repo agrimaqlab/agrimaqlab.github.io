@@ -1,0 +1,34 @@
+AGRIMAQ — VERSIONE 6.0 | Guida alla pubblicazione e alla gestione
+
+1. ANTEPRIMA
+Aprire index.html con il browser dopo avere estratto lo ZIP (non direttamente dentro lo ZIP). Le cartelle assets, css, js e admin devono rimanere accanto al file. La versione HTML autonoma fornita separatamente serve soltanto per l'anteprima, non per la pubblicazione.
+
+2. PUBBLICAZIONE INIZIALE (una sola volta)
+- Creare su GitHub l'organizzazione agrimaq se il nome è disponibile, con piano gratuito. Usare account personali distinti per gli amministratori e attivare 2FA.
+- Creare il repository PUBBLICO agrimaq.github.io nell'organizzazione, ramo main. Se il nome non è disponibile, scegliere un altro nome coerente con quello dell'organizzazione.
+- Estrarre lo ZIP e caricare TUTTO il contenuto nella radice del repository, non la cartella contenitrice e non lo ZIP. In particolare includere .pages.yml, .github/workflows/pages.yml e .nojekyll. Per evitare problemi con file nascosti, usare GitHub Desktop: clonare il repository, copiare il contenuto estratto nella cartella clonata, commit e push.
+- GitHub > repository > Settings > Pages > Source: GitHub Actions. Non selezionare Deploy from a branch: il CMS richiede il build automatizzato.
+- Actions > Publish AgrimAQ and synchronize ORCID > Run workflow > main. Verificare che build e deploy siano verdi; aprire il link del deployment. Se disponibile attivare Enforce HTTPS.
+- La pubblicazione non è stata effettuata da ChatGPT; occorre la configurazione del tuo account.
+
+3. EDITOR VISUALE GRATUITO
+- Aprire https://app.pagescms.org/ oppure il link Area gestione nel footer del sito.
+- Accedere con GitHub e installare/autorizzare Pages CMS esclusivamente sul repository AgrimAQ. Se l'organizzazione richiede approvazione, farla eseguire dal proprietario.
+- Selezionare repository e ramo main. Il file .pages.yml contiene già i moduli; non usare l'autogenerazione del CMS.
+- Team: aprire la lista, modificare o aggiungere una scheda, selezionare gruppo e foto, inserire ORCID (solo codice), Scopus ID se noto e URL ResearchGate. Compilare i campi IT ed EN. È possibile aggiungere la foto di Marika da qui.
+- Progetti: modificare abstract, loghi, finanziamento, partner, risultati e documenti PDF. Distinguere risultati attesi e conseguiti.
+- News ed eventi: aggiungere una voce con data AAAA-MM-GG, titolo, testo bilingue, eventuale immagine, link e PDF pubblico. La lista è vuota inizialmente, i social restano visibili.
+- Strumentazione: aggiornare singole immagini e didascalie, o sostituire il pannello unitario con un nuovo file già composto. Non viene ricomposto automaticamente.
+- Contatti e social, Homepage, Formazione, Linee di ricerca, Spin-off: utilizzare i moduli omonimi.
+- Save: ogni salvataggio modifica i file JSON nel repository, avvia GitHub Actions, che rigenera index.html nel pacchetto di pubblicazione e lo distribuisce. Controllare Actions se l'aggiornamento non appare. Il file index.html nel ramo main è una copia iniziale: non modificarlo per aggiornare i contenuti. La versione online è il risultato dell'ultimo build riuscito.
+- Per tornare indietro, annullare il commit errato o ripristinare il file JSON precedente da GitHub; il sito viene rigenerato. Per la grafica, modificare templates/site.html, css/site.css, js/ e/o scripts/build_site.py.
+- Pages CMS è un servizio esterno con piano gratuito per modifica, media e collaboratori; ruoli granulari e cloud storage sono Pro. Il link /admin/ è una pagina di accesso pubblica, non contiene credenziali. Il permesso effettivo è verificato da GitHub/Pages CMS. Non condividere account, password o token; concedere accesso soltanto a persone autorizzate. Non caricare dati privati, documenti interni o foto non autorizzate: il repository è pubblico, anche la cronologia.
+
+4. PUBBLICAZIONI E SCOPUS
+Il workflow tenta ogni giorno il recupero dei lavori pubblici di Marika Pellegrini (ORCID 0000-0002-0073-9935) e degli identificativi Scopus collegati agli ORCID dei membri senza ID esplicito. È necessaria la verifica in GitHub dopo il primo deploy. Se ORCID richiede un token read-public, crearlo tramite ORCID e salvarlo solo come secret ORCID_READ_TOKEN in Settings > Secrets and variables > Actions. Mai inserirlo nei file. La prima lista è una selezione preesistente, non una sincronizzazione live; in caso di errore ORCID durante un push viene utilizzata la selezione iniziale; in caso di errore durante una sincronizzazione programmata il sito precedente rimane online. Camilla: ResearchGate non disponibile. Marika: foto non ancora fornita.
+
+5. NOTE E VERIFICHE PRIMA DELLA MESSA ONLINE
+Mantenuti i contenuti della v5. I dati finanziari BIO.ZA.FF vanno validati con il decreto di concessione; gli estremi INNOWINE sono quelli già riportati nella v5 (SINAB e CUP hanno date di fine diverse). Il pannello attuale contiene immagini rielaborate, segnalate come illustrative; la galleria contiene le foto originali. Il logo BIO.ZA.FF è una ricostruzione grafica preliminare. Il logo Agroqualis esterno potrebbe non caricarsi: sostituirlo con una copia locale ufficiale tramite CMS. Verificare le autorizzazioni per i loghi e le fotografie, la titolarità istituzionale e l'informativa privacy prima di pubblicare. Nessun sistema di analytics aggiunto.
+
+6. SUPPORTO TECNICO
+Build locale: python scripts/build_site.py (Python 3, nessuna dipendenza esterna). Per vedere il sito con tutti i file JSON: python -m http.server 8000, quindi aprire http://localhost:8000. Il sito è statico; non richiede database, hosting server-side o password proprie. La configurazione del CMS è già predisposta ma il login e la pubblicazione effettiva non sono verificabili senza il repository online.

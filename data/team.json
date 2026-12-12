@@ -1,0 +1,76 @@
+{
+  "members": [
+    {
+      "name": "Marika Pellegrini, PhD",
+      "group": "leadership",
+      "photo": "",
+      "role_it": "Professoressa associata · Responsabile del laboratorio",
+      "role_en": "Associate Professor · Lab head",
+      "bio_it": "Microbiologia agraria, microrganismi benefici, biodiversità del suolo, biocontrollo e biotecnologie ambientali.",
+      "bio_en": "Agricultural microbiology, beneficial microorganisms, soil biodiversity, biocontrol and environmental biotechnology.",
+      "orcid": "0000-0002-0073-9935",
+      "scopus_id": "",
+      "researchgate": "https://www.researchgate.net/profile/Marika-Pellegrini"
+    },
+    {
+      "name": "Beatrice Farda, PhD",
+      "group": "leadership",
+      "photo": "/assets/beatrice-farda.webp",
+      "role_it": "Ricercatrice post-doc · Responsabile della ricerca",
+      "role_en": "Post Doc Researcher · Research head",
+      "bio_it": "Microbiologia ambientale e applicata, microrganismi biostimolanti e biocontrollo, interazioni pianta-microrganismo.",
+      "bio_en": "Environmental and applied microbiology, microbial biostimulants and biocontrol, plant–microbe interactions.",
+      "orcid": "0000-0003-4202-0352",
+      "scopus_id": "57316094900",
+      "researchgate": "https://www.researchgate.net/profile/Beatrice-Farda-2"
+    },
+    {
+      "name": "Oscar Gialdini",
+      "group": "phd",
+      "photo": "/assets/oscar-gialdini.webp",
+      "role_it": "Dottorando",
+      "role_en": "PhD student",
+      "bio_it": "",
+      "bio_en": "",
+      "orcid": "0009-0008-9201-8895",
+      "scopus_id": "",
+      "researchgate": "https://www.researchgate.net/profile/Oscar-Giuseppe-Gialdini"
+    },
+    {
+      "name": "Amedeo Mignini",
+      "group": "phd",
+      "photo": "/assets/amedeo-mignini.webp",
+      "role_it": "Dottorando",
+      "role_en": "PhD student",
+      "bio_it": "",
+      "bio_en": "",
+      "orcid": "0009-0000-7583-5019",
+      "scopus_id": "",
+      "researchgate": "https://www.researchgate.net/profile/Amedeo-Mignini"
+    },
+    {
+      "name": "Enrico Sabbi",
+      "group": "phd",
+      "photo": "/assets/enrico-sabbi.webp",
+      "role_it": "Dottorando · Micologo",
+      "role_en": "PhD student · Mycologist",
+      "bio_it": "",
+      "bio_en": "",
+      "orcid": "0009-0000-4864-6474",
+      "scopus_id": "",
+      "researchgate": "https://www.researchgate.net/profile/Enrico-Sabbi"
+    },
+    {
+      "name": "Camilla Salvatori",
+      "group": "phd",
+      "photo": "/assets/camilla-salvatori.webp",
+      "role_it": "Dottoranda",
+      "role_en": "PhD student",
+      "bio_it": "",
+      "bio_en": "",
+      "orcid": "0009-0002-0507-0481",
+      "scopus_id": "",
+      "researchgate": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "name": "INNOWINE",
+      "logo": "/assets/innowine.webp",
+      "funding_label": "MASAF · RESEARCH",
+      "title_it": "Riduzione dell’uso di mezzi tecnici in vigneti biologici e biodinamici",
+      "title_en": "Reducing agricultural inputs in organic and biodynamic vineyards",
+      "abstract_it": "Il progetto studia formulati microbici e preparati biodinamici per ridurre l’impiego di rame nei vigneti di Trebbiano, valutando salute delle piante, fertilità del suolo e qualità di uve e vini.",
+      "abstract_en": "The project investigates microbial formulations and biodynamic preparations to reduce copper use in Trebbiano vineyards, assessing plant health, soil fertility and grape and wine quality.",
+      "funding_it": "13/02/2025 – 13/10/2027 (scheda SINAB) · Spesa ammessa € 288.091 · Contributo MASAF € 259.281,90 · CUP E77F24000230005",
+      "funding_en": "13 Feb 2025 – 13 Oct 2027 (SINAB factsheet) · Eligible costs €288,091 · MASAF grant €259,281.90 · CUP E77F24000230005",
+      "partners_it": "Coordinamento: UnivAQ – Marika Pellegrini. Unità operative: Università G. d’Annunzio Chieti-Pescara, Università di Teramo, AGIRE S.c.ar.l.",
+      "partners_en": "Coordinator: UnivAQ – Marika Pellegrini. Partners: G. d’Annunzio University of Chieti-Pescara, University of Teramo, AGIRE S.c.ar.l.",
+      "outcomes_it": "Risultati attesi: riduzione degli input, miglioramento dello stato fitosanitario, biodiversità del suolo e qualità vitivinicola. Risultati sperimentali da aggiornare.",
+      "outcomes_en": "Expected outcomes: lower inputs, better plant health, soil biodiversity and wine quality. Experimental results to be added.",
+      "notice_it": "Finanziato dal MASAF, D.M. n. 0540396 del 14/10/2024; avviso D.M. n. 9220340 dell’8/10/2020.",
+      "notice_en": "Funded by MASAF, Ministerial Decree No. 0540396 of 14 October 2024; call No. 9220340 of 8 October 2020.",
+      "link": "https://sinab.it/wp-content/uploads/2025/02/INNOWINE.pdf",
+      "link_label_it": "Scheda ufficiale SINAB ↗",
+      "link_label_en": "Official SINAB factsheet ↗",
+      "document": ""
+    },
+    {
+      "name": "BIO.ZA.FF",
+      "logo": "/assets/biozaff-restored.webp",
+      "funding_label": "MASAF · RESEARCH",
+      "title_it": "Innovazione nella coltivazione biologica dello zafferano e nella trasformazione e valorizzazione di diverse piante officinali",
+      "title_en": "Innovation in organic saffron cultivation and processing and valorisation of medicinal plants",
+      "abstract_it": "Sviluppo di consorzi microbici benefici e strategie di biocontrollo di Fusarium nello zafferano; sperimentazione di tecnologie di somministrazione localizzata e metodi estrattivi sostenibili per lavanda, elicriso, vetiver, genziana lutea e iperico.",
+      "abstract_en": "Development of beneficial microbial consortia and Fusarium biocontrol strategies in saffron; testing targeted inoculation and sustainable extraction methods for lavender, immortelle, vetiver, yellow gentian and St John’s wort.",
+      "funding_it": "Durata prevista: 36 mesi · Spesa indicata nella scheda: € 290.000 · Contributo MASAF indicato: € 275.500",
+      "funding_en": "Planned duration: 36 months · Proposed eligible costs: €290,000 · MASAF contribution indicated: €275,500",
+      "partners_it": "Coordinamento: UnivAQ – Marika Pellegrini. Unità operativa: AGIRE S.c.ar.l. Aziende: Garofalo Emilio, Fattoria Biodinamica Antica Fonte, Azienda Agricola Biondo, Agricoltori Alternativi.",
+      "partners_en": "Coordinator: UnivAQ – Marika Pellegrini. Partner: AGIRE S.c.ar.l. Farms: Garofalo Emilio, Fattoria Biodinamica Antica Fonte, Azienda Agricola Biondo, Agricoltori Alternativi.",
+      "outcomes_it": "Risultati attesi: protocolli di coltivazione e trasformazione sostenibili, miglioramento della salute del suolo e valorizzazione dei composti bioattivi. Risultati sperimentali da aggiornare.",
+      "outcomes_en": "Expected outcomes: sustainable cultivation and processing protocols, improved soil health and valorisation of bioactive compounds. Experimental results to be added.",
+      "notice_it": "Fonte: Allegato B, scheda generale di progetto.",
+      "notice_en": "Source: Annex B, general project description.",
+      "link": "",
+      "link_label_it": "",
+      "link_label_en": "",
+      "document": ""
+    }
+  ]
+}

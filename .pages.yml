@@ -1,0 +1,387 @@
+media:
+- name: images
+  label: Immagini
+  input: assets
+  output: /assets
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  rename: safe
+  maxsize: 8MB
+- name: documents
+  label: Documenti pubblici
+  input: documents
+  output: /documents
+  extensions:
+  - pdf
+  rename: safe
+  maxsize: 15MB
+content:
+- name: home
+  label: Homepage
+  type: file
+  path: data/home.json
+  fields:
+  - name: photo
+    label: Foto del laboratorio
+    type: image
+    options:
+      media: images
+  - name: tagline_it
+    label: Slogan (IT)
+    type: string
+    required: true
+  - name: tagline_en
+    label: Slogan (EN)
+    type: string
+    required: true
+  - name: description_it
+    label: Presentazione (IT)
+    type: text
+    required: true
+  - name: description_en
+    label: Presentazione (EN)
+    type: text
+    required: true
+- name: team
+  label: Team
+  type: file
+  path: data/team.json
+  fields:
+  - name: members
+    label: Componenti
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: name
+      label: Nome e titolo
+      type: string
+      required: true
+    - name: group
+      label: Gruppo
+      type: select
+      required: true
+      options:
+        values:
+        - label: Responsabili / ricercatori
+          value: leadership
+        - label: Dottorandi
+          value: phd
+    - name: photo
+      label: Ritratto
+      type: image
+      options:
+        media: images
+    - name: role_it
+      label: Ruolo (IT)
+      type: string
+      required: true
+    - name: role_en
+      label: Ruolo (EN)
+      type: string
+      required: true
+    - name: bio_it
+      label: Biografia (IT)
+      type: text
+    - name: bio_en
+      label: Biografia (EN)
+      type: text
+    - name: orcid
+      label: ORCID (solo identificativo)
+      type: string
+    - name: scopus_id
+      label: Scopus Author ID (solo numero)
+      type: string
+    - name: researchgate
+      label: URL ResearchGate
+      type: string
+- name: projects
+  label: Progetti
+  type: file
+  path: data/projects.json
+  fields:
+  - name: projects
+    label: Progetti
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: name
+      label: Acronimo
+      type: string
+      required: true
+    - name: logo
+      label: Logo
+      type: image
+      options:
+        media: images
+    - name: funding_label
+      label: Etichetta finanziatore
+      type: string
+    - name: title_it
+      label: Titolo (IT)
+      type: string
+      required: true
+    - name: title_en
+      label: Titolo (EN)
+      type: string
+      required: true
+    - name: abstract_it
+      label: Abstract (IT)
+      type: text
+      required: true
+    - name: abstract_en
+      label: Abstract (EN)
+      type: text
+      required: true
+    - name: funding_it
+      label: Finanziamento / durata / CUP (IT)
+      type: text
+    - name: funding_en
+      label: Finanziamento / durata / CUP (EN)
+      type: text
+    - name: partners_it
+      label: Partenariato (IT)
+      type: text
+    - name: partners_en
+      label: Partenariato (EN)
+      type: text
+    - name: outcomes_it
+      label: Risultati attesi o conseguiti (specificare) (IT)
+      type: text
+    - name: outcomes_en
+      label: Risultati attesi o conseguiti (specificare) (EN)
+      type: text
+    - name: notice_it
+      label: Fonte / nota (IT)
+      type: text
+    - name: notice_en
+      label: Fonte / nota (EN)
+      type: text
+    - name: link
+      label: URL esterno
+      type: string
+    - name: link_label_it
+      label: Testo link (IT)
+      type: string
+    - name: link_label_en
+      label: Testo link (EN)
+      type: string
+    - name: document
+      label: PDF pubblico
+      type: file
+      options:
+        media: documents
+- name: research
+  label: Linee di ricerca
+  type: file
+  path: data/research.json
+  fields:
+  - name: topics
+    label: Linee
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{tag}'
+    fields:
+    - name: tag
+      label: Etichetta
+      type: string
+      required: true
+    - name: title_it
+      label: Titolo (IT)
+      type: string
+      required: true
+    - name: title_en
+      label: Titolo (EN)
+      type: string
+      required: true
+    - name: description_it
+      label: Descrizione (IT)
+      type: text
+      required: true
+    - name: description_en
+      label: Descrizione (EN)
+      type: text
+      required: true
+- name: facilities
+  label: Strumentazione
+  type: file
+  path: data/facilities.json
+  fields:
+  - name: bench_photo
+    label: Foto banco
+    type: image
+    options:
+      media: images
+  - name: bench_caption_it
+    label: Didascalia banco (IT)
+    type: text
+  - name: bench_caption_en
+    label: Didascalia banco (EN)
+    type: text
+  - name: panel_photo
+    label: Pannello fotografico
+    type: image
+    options:
+      media: images
+  - name: panel_notice_it
+    label: Nota sulla rielaborazione (IT)
+    type: text
+  - name: panel_notice_en
+    label: Nota sulla rielaborazione (EN)
+    type: text
+  - name: equipment
+    label: Galleria originale
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{caption_it}'
+    fields:
+    - name: photo
+      label: Foto
+      type: image
+      options:
+        media: images
+    - name: caption_it
+      label: Didascalia (IT)
+      type: string
+      required: true
+    - name: caption_en
+      label: Didascalia (EN)
+      type: string
+      required: true
+- name: news
+  label: News ed eventi
+  type: file
+  path: data/news.json
+  fields:
+  - name: items
+    label: Notizie
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title_it}'
+    fields:
+    - name: date
+      label: Data (AAAA-MM-GG)
+      type: string
+      required: true
+      pattern: ^\d{4}-\d{2}-\d{2}$
+    - name: photo
+      label: Foto
+      type: image
+      options:
+        media: images
+    - name: title_it
+      label: Titolo (IT)
+      type: string
+      required: true
+    - name: title_en
+      label: Titolo (EN)
+      type: string
+      required: true
+    - name: description_it
+      label: Testo (IT)
+      type: text
+      required: true
+    - name: description_en
+      label: Testo (EN)
+      type: text
+      required: true
+    - name: link
+      label: URL esterno
+      type: string
+    - name: document
+      label: PDF pubblico
+      type: file
+      options:
+        media: documents
+- name: contacts
+  label: Contatti e social
+  type: file
+  path: data/contacts.json
+  fields:
+  - name: affiliation_it
+    label: Affiliazione (IT)
+    type: text
+  - name: affiliation_en
+    label: Affiliazione (EN)
+    type: text
+  - name: emails
+    label: Email
+    type: string
+    list: true
+  - name: university_url
+    label: URL Università
+    type: string
+  - name: facebook
+    label: URL Facebook
+    type: string
+  - name: instagram
+    label: URL Instagram
+    type: string
+  - name: instagram_handle
+    label: Nome Instagram
+    type: string
+- name: education
+  label: Formazione
+  type: file
+  path: data/education.json
+  fields:
+  - name: title_it
+    label: Titolo (IT)
+    type: string
+    required: true
+  - name: title_en
+    label: Titolo (EN)
+    type: string
+    required: true
+  - name: description_it
+    label: Descrizione (IT)
+    type: text
+    required: true
+  - name: description_en
+    label: Descrizione (EN)
+    type: text
+    required: true
+- name: spinoff
+  label: Spin-off Agroqualis
+  type: file
+  path: data/spinoff.json
+  fields:
+  - name: url
+    label: URL sito
+    type: string
+  - name: logo
+    label: Logo locale (preferibile)
+    type: image
+    options:
+      media: images
+  - name: logo_url
+    label: URL logo esterno (alternativa)
+    type: string
+  - name: description_it
+    label: Descrizione (IT)
+    type: text
+    required: true
+  - name: description_en
+    label: Descrizione (EN)
+    type: text
+    required: true
+  - name: tagline_it
+    label: Slogan (IT)
+    type: string
+  - name: tagline_en
+    label: Slogan (EN)
+    type: string

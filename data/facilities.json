@@ -1,0 +1,55 @@
+{
+  "bench_photo": "/assets/lab-molecular.webp",
+  "panel_photo": "/assets/equipment-panel.webp",
+  "equipment": [
+    {
+      "photo": "/assets/autoclaves.webp",
+      "caption_it": "Autoclavi",
+      "caption_en": "Autoclaves"
+    },
+    {
+      "photo": "/assets/bioreactor.webp",
+      "caption_it": "Bioreattore BIOSTAT B",
+      "caption_en": "BIOSTAT B bioreactor"
+    },
+    {
+      "photo": "/assets/vessel.webp",
+      "caption_it": "Vessel di bioreazione",
+      "caption_en": "Bioreaction vessel"
+    },
+    {
+      "photo": "/assets/freezer.webp",
+      "caption_it": "Crioconservazione a −80 °C",
+      "caption_en": "Ultra-low-temperature storage at −80 °C"
+    },
+    {
+      "photo": "/assets/chamber.webp",
+      "caption_it": "Camera climatica",
+      "caption_en": "Climate chamber"
+    },
+    {
+      "photo": "/assets/rhizobox.webp",
+      "caption_it": "Rhizobox",
+      "caption_en": "Rhizoboxes"
+    },
+    {
+      "photo": "/assets/extraction.webp",
+      "caption_it": "Estrazione automatizzata di DNA",
+      "caption_en": "Automated DNA extraction"
+    },
+    {
+      "photo": "/assets/gel.webp",
+      "caption_it": "Elettroforesi E-Gel Power Snap Plus",
+      "caption_en": "E-Gel Power Snap Plus electrophoresis"
+    },
+    {
+      "photo": "/assets/minion.webp",
+      "caption_it": "Sequenziatore MinION e workstation",
+      "caption_en": "MinION sequencer and workstation"
+    }
+  ],
+  "bench_caption_it": "Banco di microbiologia molecolare · fotografia del laboratorio",
+  "bench_caption_en": "Molecular microbiology bench · laboratory photograph",
+  "panel_notice_it": "Pannello illustrativo con fotografie originali di estrattore DNA ed elettroforesi e altre immagini rielaborate digitalmente; disposizione e sfondi possono differire.",
+  "panel_notice_en": "Illustrative panel with original DNA extraction and electrophoresis photographs and other digitally reworked images; layout and backgrounds may differ."
+}

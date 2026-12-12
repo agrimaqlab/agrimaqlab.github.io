@@ -1,0 +1,46 @@
+{
+  "topics": [
+    {
+      "tag": "SOIL",
+      "title_it": "Microbioma e salute del suolo",
+      "title_en": "Soil microbiome and health",
+      "description_it": "Diversità microbica, attività biologica e funzionalità degli ecosistemi del suolo.",
+      "description_en": "Microbial diversity, biological activity and soil ecosystem functioning."
+    },
+    {
+      "tag": "PLANT",
+      "title_it": "Interazioni pianta–microrganismo",
+      "title_en": "Plant–microbe interactions",
+      "description_it": "Microrganismi benefici, crescita vegetale e risposte agli stress ambientali.",
+      "description_en": "Beneficial microbes, plant growth and responses to environmental stress."
+    },
+    {
+      "tag": "BIOTECH",
+      "title_it": "Biotecnologie microbiche",
+      "title_en": "Microbial biotechnology",
+      "description_it": "Isolamento, caratterizzazione e sviluppo di bioformulati e applicazioni microbiche.",
+      "description_en": "Isolation, characterization and development of microbial formulations and applications."
+    },
+    {
+      "tag": "OMICS",
+      "title_it": "Microbiologia molecolare",
+      "title_en": "Molecular microbiology",
+      "description_it": "Analisi molecolari, sequenziamento e studio delle comunità microbiche.",
+      "description_en": "Molecular analyses, sequencing and microbial community profiling."
+    },
+    {
+      "tag": "FOOD",
+      "title_it": "Microbiologia e qualità alimentare",
+      "title_en": "Food microbiology and quality",
+      "description_it": "Studio dei microrganismi e della qualità delle matrici agroalimentari.",
+      "description_en": "Investigation of microorganisms and the quality of agri-food matrices."
+    },
+    {
+      "tag": "CLIMATE",
+      "title_it": "Agricoltura sostenibile",
+      "title_en": "Sustainable agriculture",
+      "description_it": "Strategie biologiche per l’efficienza delle risorse e la resilienza ai cambiamenti ambientali.",
+      "description_en": "Biological strategies for resource efficiency and resilience to environmental change."
+    }
+  ]
+}
