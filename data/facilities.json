@@ -1,4 +1,8 @@
 {
   "bench_photo": "/assets/lab-molecular.webp",
-  "panel_photo": "/assets/equipment-panel.webp"
+  "bench_caption_it": " ",
+  "bench_caption_en": " ",
+  "panel_photo": "/assets/equipment-panel.webp",
+  "panel_notice_it": " ",
+  "panel_notice_en": " "
 }
