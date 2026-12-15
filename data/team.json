@@ -30,6 +30,8 @@
       "photo": "/assets/oscar.png",
       "role_it": "Dottorando",
       "role_en": "PhD student",
+      "bio_it": "Microbioma degli anfibi e conservazione della biodiversità\n\nStudio della composizione e delle funzionalità delle comunità microbiche associate agli anfibi attraverso approcci microbiologici e metagenomici. La ricerca indaga le interazioni tra microbiota, ospite e ambiente, valutando l'impatto degli stress ambientali e il ruolo dei microrganismi nella conservazione della biodiversità.",
+      "bio_en": "Amphibian microbiome and biodiversity conservation\n\nStudy of the composition and functions of amphibian-associated microbial communities through microbiological and metagenomic approaches. The research investigates microbiota–host–environment interactions, assessing the impact of environmental stressors and the role of microorganisms in biodiversity conservation.",
       "orcid": "0009-0008-9201-8895",
       "researchgate": "https://www.researchgate.net/profile/Oscar-Giuseppe-Gialdini"
     },
@@ -39,6 +41,8 @@
       "photo": "/assets/ritratto-sorridente-del-medico-in-camice.png",
       "role_it": "Dottorando",
       "role_en": "PhD student",
+      "bio_it": "Biotecnologie microbiche per la gestione sostenibile delle risorse idriche\n\nSelezione e ottimizzazione di formulati microbici, anche in combinazione con ammendanti, per migliorare la ritenzione idrica del suolo e l'efficienza di utilizzo dell'acqua nelle colture agrarie. La ricerca integra sperimentazioni di laboratorio e in pieno campo, analizzando la risposta vegetale e le dinamiche delle comunità microbiche del suolo.",
+      "bio_en": "Microbial biotechnology for sustainable water management\n\nSelection and optimization of microbial formulations, including combinations with soil amendments, to improve soil water retention and water-use efficiency in agricultural crops. The research integrates laboratory and field experiments, assessing plant responses and soil microbial community dynamics.",
       "orcid": "0009-0000-7583-5019",
       "researchgate": "https://www.researchgate.net/profile/Amedeo-Mignini"
     },
@@ -48,6 +52,8 @@
       "photo": "/assets/enrico.png",
       "role_it": "Dottorando · Micologo",
       "role_en": "PhD student · Mycologist",
+      "bio_it": "Micorrizazione e riforestazione sostenibile\n\nSviluppo e ottimizzazione di tecniche di micorrizazione di specie vegetali di interesse forestale, finalizzate al miglioramento della resilienza e dell'adattamento ambientale. La ricerca mira alla realizzazione di sistemi di riforestazione naturaliforme e multiproduttiva, integrando conservazione della biodiversità e valorizzazione delle risorse forestali e tartuficole.",
+      "bio_en": "Mycorrhization and sustainable reforestation\n\nDevelopment and optimization of mycorrhization techniques for forest plant species to enhance resilience and environmental adaptation. The research aims to establish nature-based, multipurpose reforestation systems, combining biodiversity conservation with the valorization of forest resources and truffle production.",
       "orcid": "0009-0000-4864-6474",
       "researchgate": "https://www.researchgate.net/profile/Enrico-Sabbi"
     },
@@ -57,6 +63,8 @@
       "photo": "/assets/ritratto-professionale-in-camice-bianco.png",
       "role_it": "Dottoranda",
       "role_en": "PhD student",
+      "bio_it": "Bioprocessi per la produzione di biostimolanti e biomolecole di interesse agrario\n\nSelezione e caratterizzazione di microrganismi con proprietà biostimolanti e di biocontrollo, con particolare attenzione alle micorrize, agli enzimi e ai metaboliti secondari. La ricerca comprende lo sviluppo, l'ottimizzazione e lo scale-up dei bioprocessi produttivi, la formulazione dei prodotti e la loro validazione in ambiente operativo.",
+      "bio_en": "Bioprocesses for the production of biostimulants and biomolecules of agricultural interest\n\nSelection and characterization of microorganisms with biostimulant and biocontrol properties, with particular emphasis on mycorrhizal fungi, enzymes and secondary metabolites. The research encompasses the development, optimization and scale-up of bioprocesses, product formulation and validation under operational conditions.",
       "orcid": "0009-0002-0507-0481"
     }
   ]
