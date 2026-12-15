@@ -34,6 +34,13 @@
       "title_en": "Sustainable agriculture",
       "description_it": "Strategie biologiche per l’efficienza delle risorse e la resilienza ai cambiamenti ambientali.",
       "description_en": "Biological strategies for resource efficiency and resilience to environmental change."
+    },
+    {
+      "tag": "Bioprocesses",
+      "title_it": "Bioprocessi",
+      "title_en": "Bioprocesses",
+      "description_it": "Sviluppo e ottimizzazione di bioprocessi, dalla scala di laboratorio alla scala pilota e industriale, per la valorizzazione delle risorse biologiche.",
+      "description_en": "Development and optimization of bioprocesses, from laboratory to pilot and industrial scales, for the valorization of biological resources."
     }
   ]
 }
